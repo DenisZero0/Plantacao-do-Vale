@@ -1,0 +1,32 @@
+PLANTAÇÃO DO VALE v1 — MODELOS EDITÁVEIS
+========================================
+
+Estrutura (mesma ideia do Vale Selvagem):
+- index.html .............. o jogo
+- modelos/maquinas/ ....... trator, colheitadeira, plantadeira, arado,
+                            pulverizador e carreta em JSON separados
+- modelos/cenario/ ........ casa, celeiro, silo e árvore em JSON
+- modelos/personagem/ ..... fazendeiro em JSON (partes: corpo, pernas, braços)
+- LEIA-ME-MODELOS.txt ..... este arquivo
+
+Como editar um modelo:
+1. Abra o Modelador de caixas e importe o JSON (ex.: modelos/maquinas/trator.json).
+   Nas máquinas, as rodas ficam separadas em "rodas" pra poder girar, e o
+   "engate" diz onde o implemento prende no trator — não apague essas partes.
+2. Altere do seu jeito e exporte por cima do mesmo arquivo, mesmo nome e pasta.
+3. Abra o jogo SERVIDO e recarregue: o modelo novo aparece no jogo.
+
+IMPORTANTE: abrindo o index.html direto do arquivo (file://), o navegador
+bloqueia a leitura da pasta modelos/ e o jogo usa os modelos embutidos
+(os mesmos desta versão), com um aviso discreto embaixo na tela.
+Para as edições valerem: suba o zip -itch no itch.io, ou rode um servidor
+local na pasta do pacote (python -m http.server 8000) e abra
+http://localhost:8000/
+
+Como joga:
+- Escolha a fazenda, limpe o mato (foice), are (enxada), plante (semente,
+  Q troca milho/trigo/tomate), regue (regador) e colha (mão) com E.
+- F entra no trator/colheitadeira; G engata plantadeira, arado, pulverizador
+  ou carreta no trator; T liga o implemento ou a plataforma da colheitadeira.
+- U descarrega a colheitadeira na carreta; B no silo compra semente e vende.
+- Dormir na porta da casa passa o dia e a plantação cresce.
